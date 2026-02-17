@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<meta lang="en" http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html>
+<head>
+    <title>Edit Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Edit Student</h2>
+
+    <form method="post">
+        <label for="name">Name:</label>
+        <input type="text" name="name" value="{{ student.name }}" placeholder="name" required>
+        <label for="course">Course:</label>
+        <input type="text" name="course" value="{{ student.course }}" placeholder="course" required>
+        <label for="age">Age:</label>
+        <input type="number" name="age" value="{{ student.age }}" placeholder="age" required>
+        <button type="submit">Update</button>
+    </form>
+
+    <a class="back" href="/">⬅ Back</a>
+</div>
+
+</body>
+</html>
